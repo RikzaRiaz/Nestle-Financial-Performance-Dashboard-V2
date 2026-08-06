@@ -14,27 +14,27 @@ While V1 used the annual report's six-year financial summary, V2 goes further; f
 ### 1. Working Capital Analysis
 Debtor Days, Creditor Days, Trade Debts vs Payables - reveals Nestle's strong working capital position, collecting cash in ~4 days while taking ~150 days to pay suppliers.
 
-![Working Capital](Working_Capital.png)
+[Working Capital](Working_Capital.png)
 
 ### 2. Cash Flow Analysis
 Operating, Investing, and Financing cash flow trends - confirms strong and improving operational cash generation with no going-concern issues.
 
-![Cash Flow](Cash_Flow.png)
+[Cash Flow](Cash_Flow.png)
 
 ### 3. Expense Breakdown Analysis
 Distribution cost, admin expense, and finance cost trends as a % of sales - highlights rising expense intensity even as finance costs decline due to deleveraging.
 
-![Expense Breakdown](Expense_Breakdown.png)
+[Expense Breakdown](Expense_Breakdown.png)
 
 ### 4. Balance Sheet Structure
 Current vs non-current assets and liabilities composition - shows a liabilities-funded balance sheet balanced by strong cash generation.
 
-![Balance Sheet](Balance_Sheet.png)
+[Balance Sheet](Balance_Sheet.png)
 
 ### 5. Profit vs Cash Flow Reconciliation
 Comparing Net Profit to Net Operating Cash Flow - shows improving earnings quality, with cash generation overtaking accounting profit in FY2023–2024.
 
-![Profit vs CF](Profit_vs_CF.png)
+[Profit vs CF](Profit_vs_CF.png)
 
 ## 🔑 Key Insights
 
@@ -61,4 +61,4 @@ Comparing Net Profit to Net Operating Cash Flow - shows improving earnings quali
 
 ## 👤 About Me
 
-Built by [Rikza Riaz](https://linkedin.com/in/Rikza Riaz) as a self-directed project to practice financial statement analysis and Power BI dashboard development.
+Built by [Rikza Riaz](https://linkedin.com/in/RikzaRiaz) as a self-directed project to practice financial statement analysis and Power BI dashboard development.
